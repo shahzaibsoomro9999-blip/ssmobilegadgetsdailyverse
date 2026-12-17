@@ -23,6 +23,7 @@ jobs:
           mkdir -p _site
           unzip -o site.zip -d _site
           cp index.html _site/index.html
+          cp 404.html robots.txt sitemap.xml _site/
           cp google6684954ff0223008.html _site/
           echo "ssmobilegadgetsdailyverse.store" > _site/CNAME
           ls -la _site
