@@ -22,6 +22,7 @@ jobs:
         run: |
           mkdir -p _site
           unzip -o site.zip -d _site
+          cp index.html _site/index.html
           echo "ssmobilegadgetsdailyverse.store" > _site/CNAME
           ls -la _site
       - uses: actions/configure-pages@v5
